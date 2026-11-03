@@ -1,0 +1,33 @@
+# NoSQL Schema Inspector - Python dependencies
+# Install everything with: pip install -r requirements.txt
+
+# Web interface
+streamlit==1.57.0
+
+# Databases
+pymongo==4.17.0                 # MongoDB & MongoDB Atlas
+CouchDB==1.2                    # CouchDB
+google-cloud-firestore==2.27.0  # Firebase Firestore
+firebase-admin==7.5.0           # Firebase Admin SDK (Firestore connector)
+
+# Visualization & data
+plotly==6.7.0
+pandas==3.0.2
+python-dateutil>=2.9.0          # date parsing in the semantic profiler
+Pillow>=10.0.0                  # favicon loading
+
+# PDF export (security and quality reports)
+reportlab==4.5.0
+
+# Environment configuration
+python-dotenv>=1.0.1
+
+# ---------------------------------------------------------------------------
+# AI assistant (optional) - NOT a Python package.
+# The assistant talks to a LOCAL language model through an OpenAI-compatible
+# HTTP API, so no pip package and no API key are needed. Install Ollama
+# (https://ollama.com) separately, then download a model once:
+#     ollama pull llama3.2:3b
+# Endpoint, model and key are configured in .env (see .env.example).
+# The rest of the application works without it.
+# ---------------------------------------------------------------------------

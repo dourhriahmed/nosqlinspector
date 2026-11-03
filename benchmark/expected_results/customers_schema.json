@@ -1,0 +1,203 @@
+{
+  "customer_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "C000001",
+      "C000002",
+      "C000003"
+    ]
+  },
+  "first_name": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Khadija",
+      "Lamia",
+      "Taha"
+    ]
+  },
+  "last_name": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Ouchen",
+      "Nejjar",
+      "El Yousfi"
+    ]
+  },
+  "gender": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "F",
+      "F",
+      "M"
+    ]
+  },
+  "email": {
+    "types": {
+      "string": 4992,
+      "null": 8
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "khadija.ouchen76@yahoo.com",
+      "lamia.nejjar@yahoo.com",
+      "taha.elyousfi30@iam.ma"
+    ]
+  },
+  "phone": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "+212602501652",
+      "+212739147811",
+      "+212607000352"
+    ]
+  },
+  "password": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "$2b$12$jx.xqTH7TDE0kxsg8Whzl1irAMQDMEPmVVLP5nkIsIW9mhpzvMASP",
+      "$2b$12$pkWkbOh6pF2uvTQI.ss8ueEmzeKVI754kdFV9xNNiDsy8gGo6Ifk7",
+      "$2b$12$dgs2iNcYEoUY1BnnBsxEKgGJb1Cx0Eng.DuNYc13I.W5wQqswodKL"
+    ]
+  },
+  "address": {
+    "types": {
+      "object": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": []
+  },
+  "address.street": {
+    "types": {
+      "string": 4984
+    },
+    "count": 4984,
+    "presence": 99.7,
+    "samples": [
+      "36 Avenue Moulay Youssef",
+      "36 Avenue Mohammed Diouri",
+      "133 Rue Moulay Youssef"
+    ]
+  },
+  "address.city": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Rabat",
+      "Casablanca",
+      "Tanger"
+    ]
+  },
+  "address.zip": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "10086",
+      "20071",
+      "90031"
+    ]
+  },
+  "address.region": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Rabat-Salé-Kénitra",
+      "Casablanca-Settat",
+      "Tanger-Tétouan-Al Hoceïma"
+    ]
+  },
+  "address.country": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "MA",
+      "MA",
+      "MA"
+    ]
+  },
+  "loyalty_points": {
+    "types": {
+      "integer": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      35,
+      396,
+      9
+    ]
+  },
+  "created_at": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2024-03-16T13:00:08Z",
+      "2024-08-09T15:09:49Z",
+      "2024-07-25T11:08:06Z"
+    ]
+  },
+  "address.complement": {
+    "types": {
+      "string": 1200
+    },
+    "count": 1200,
+    "presence": 24.0,
+    "samples": [
+      "Résidence Nakhil, Appt 2",
+      "Résidence Les Jardins, Appt 3",
+      "Résidence Nakhil, Appt 23"
+    ]
+  },
+  "cin": {
+    "types": {
+      "string": 1421
+    },
+    "count": 1421,
+    "presence": 28.4,
+    "samples": [
+      "C79101",
+      "R702635",
+      "D289610"
+    ]
+  }
+}

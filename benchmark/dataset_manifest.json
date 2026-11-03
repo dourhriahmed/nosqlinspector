@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-10-25T10:19:00Z",
+  "seed": 42,
+  "scale": 1.0,
+  "format": "json",
+  "anomaly_rate": 0.02,
+  "dataset_reference_date": "2026-10-24",
+  "currency": "MAD",
+  "country": "MA",
+  "counts": {
+    "customers": 300000,
+    "products": 8000,
+    "promos": 20000,
+    "orders": 2000000,
+    "payments": 1800000,
+    "shipping": 1700000
+  },
+  "public_promos": 1000,
+  "individual_promos": 19000,
+  "injected_anomalies_total": 116631,
+  "injected_anomalies_by_type": {
+    "customers.negative_value": 760,
+    "customers.weak_hash_sha1": 744,
+    "customers.invalid_format": 1456,
+    "customers.weak_hash_md5": 779,
+    "customers.missing_field": 781,
+    "customers.plaintext_password": 754,
+    "customers.null_value": 772,
+    "products.mixed_type": 34,
+    "products.missing_field": 52,
+    "products.negative_value": 78,
+    "promo.expiry_before_launch": 395,
+    "orders.orphan_reference": 9954,
+    "orders.mixed_type": 9897,
+    "shipping.null_value": 11401,
+    "orders.negative_value": 9976,
+    "orders.total_differs_from_items": 10128,
+    "payments.amount_differs_from_order_total": 23836,
+    "payments.expired_card": 5974,
+    "shipping.date_before_shipped": 11498,
+    "shipping.delivered_without_date": 11265,
+    "payments.cvv_stored_pci": 6097
+  },
+  "baseline_sensitive_fields_by_design": {
+    "customers": [
+      "email",
+      "phone",
+      "password (bcrypt-format, fake)",
+      "cin (30% of customers)",
+      "address"
+    ],
+    "payments": [
+      "card_number (public test PANs, 70% of card payments)",
+      "card_expiry",
+      "gateway_api_key / api_key / secret_key (12% of card payments, fake)",
+      "rib (bank transfers, fake)"
+    ]
+  },
+  "notes": [
+    "All personal data, keys, RIBs and CINs are fake; card numbers are public payment-gateway test PANs.",
+    "Bcrypt hashes are random strings with a valid bcrypt format (not real hashes).",
+    "Dates are ISO-8601 strings; all promo orders fall inside the promo validity window.",
+    "ground_truth.ndjson lists only injected anomalies, not the by-design sensitive fields above."
+  ]
+}

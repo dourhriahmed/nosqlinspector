@@ -1,0 +1,122 @@
+{
+  "promo_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "PUB-0001",
+      "PUB-0002",
+      "PUB-0003"
+    ]
+  },
+  "type": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "public",
+      "public",
+      "public"
+    ]
+  },
+  "label": {
+    "types": {
+      "string": 1000
+    },
+    "count": 1000,
+    "presence": 20.0,
+    "samples": [
+      "Bienvenue 2025",
+      "Rentrée scolaire 2025",
+      "Aïd Al Adha 2025"
+    ]
+  },
+  "discount_rate": {
+    "types": {
+      "integer": 3406
+    },
+    "count": 3406,
+    "presence": 68.1,
+    "samples": [
+      30,
+      10,
+      15
+    ]
+  },
+  "launch_date": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2025-11-16",
+      "2025-06-16",
+      "2025-04-27"
+    ]
+  },
+  "expiry_date": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2025-12-07",
+      "2025-08-14",
+      "2025-06-05"
+    ]
+  },
+  "code": {
+    "types": {
+      "string": 4000
+    },
+    "count": 4000,
+    "presence": 80.0,
+    "samples": [
+      "MERHBA00001",
+      "BIENVENUE00002",
+      "SAHA00003"
+    ]
+  },
+  "customer_id": {
+    "types": {
+      "string": 4000
+    },
+    "count": 4000,
+    "presence": 80.0,
+    "samples": [
+      "C035170",
+      "C079761",
+      "C189930"
+    ]
+  },
+  "discount_amount": {
+    "types": {
+      "integer": 1594
+    },
+    "count": 1594,
+    "presence": 31.9,
+    "samples": [
+      50,
+      30,
+      30
+    ]
+  },
+  "currency": {
+    "types": {
+      "string": 1594
+    },
+    "count": 1594,
+    "presence": 31.9,
+    "samples": [
+      "MAD",
+      "MAD",
+      "MAD"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "NoSQLInspector: An Open-Source Inspection Software for Document-Oriented NoSQL Databases"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/dourhriahmed/nosqlinspector"
+doi: "10.5281/zenodo.22341686"
+authors:
+  - family-names: Dourhri
+    given-names: Ahmed
+  - family-names: Hanine
+    given-names: Mohamed
+  - family-names: Ichahane
+    given-names: My Youssef
+  - family-names: Chokri
+    given-names: Zahra
+  - family-names: Sebban
+    given-names: Hiba
+  - family-names: Razzouk
+    given-names: Majda
+  - family-names: Alshuhri
+    given-names: Sulieman
+  - family-names: Talib
+    given-names: Amir Mohamed

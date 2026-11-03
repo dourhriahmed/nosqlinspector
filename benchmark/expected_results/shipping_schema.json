@@ -1,0 +1,168 @@
+{
+  "shipping_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "SHP-0000001",
+      "SHP-0000002",
+      "SHP-0000003"
+    ]
+  },
+  "order_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "O-0000001",
+      "O-0000002",
+      "O-0000003"
+    ]
+  },
+  "carrier": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Amana",
+      "Amana",
+      "Amana"
+    ]
+  },
+  "tracking_number": {
+    "types": {
+      "string": 4958,
+      "null": 42
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "AM965332001MA",
+      "AM004495895MA",
+      "AM868178571MA"
+    ]
+  },
+  "address": {
+    "types": {
+      "object": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": []
+  },
+  "address.street": {
+    "types": {
+      "string": 4988
+    },
+    "count": 4988,
+    "presence": 99.8,
+    "samples": [
+      "209 Boulevard Allal Ben Abdellah",
+      "211 Rue Mohammed V",
+      "92 Rue Al Andalous"
+    ]
+  },
+  "address.city": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Marrakech",
+      "Agadir",
+      "El Jadida"
+    ]
+  },
+  "address.zip": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "40009",
+      "80065",
+      "24053"
+    ]
+  },
+  "address.region": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Marrakech-Safi",
+      "Souss-Massa",
+      "Casablanca-Settat"
+    ]
+  },
+  "address.country": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "MA",
+      "MA",
+      "MA"
+    ]
+  },
+  "status": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "delivered",
+      "delivered",
+      "delivered"
+    ]
+  },
+  "shipped_date": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2026-02-20",
+      "2026-01-06",
+      "2025-11-03"
+    ]
+  },
+  "delivered_date": {
+    "types": {
+      "string": 4959,
+      "null": 41
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2026-02-23",
+      "2026-01-08",
+      "2025-11-04"
+    ]
+  },
+  "address.complement": {
+    "types": {
+      "string": 1253
+    },
+    "count": 1253,
+    "presence": 25.1,
+    "samples": [
+      "Résidence Les Palmiers, Appt 9",
+      "Résidence Nakhil, Appt 51",
+      "Résidence Al Wifaq, Appt 10"
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "product_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "P00001",
+      "P00002",
+      "P00003"
+    ]
+  },
+  "name": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "Lampe artisanale Safi Céramique Traditionnel",
+      "Eau de rose Garnier 250 ml",
+      "Ghassoul Dar Al Argan Bio"
+    ]
+  },
+  "brand": {
+    "types": {
+      "string": 4974
+    },
+    "count": 4974,
+    "presence": 99.5,
+    "samples": [
+      "Safi Céramique",
+      "Garnier",
+      "Dar Al Argan"
+    ]
+  },
+  "category": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "maison",
+      "beaute",
+      "beaute"
+    ]
+  },
+  "currency": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "MAD",
+      "MAD",
+      "MAD"
+    ]
+  },
+  "stock": {
+    "types": {
+      "integer": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      23,
+      58,
+      51
+    ]
+  },
+  "price": {
+    "types": {
+      "float": 2172,
+      "integer": 2298,
+      "string": 18
+    },
+    "count": 4488,
+    "presence": 89.8,
+    "samples": [
+      1439.9,
+      1109.9,
+      2209.9
+    ]
+  },
+  "supplier": {
+    "types": {
+      "string": 4488
+    },
+    "count": 4488,
+    "presence": 89.8,
+    "samples": [
+      "Nord Logistique",
+      "Fès Artisans Coop",
+      "Sahara Négoce"
+    ]
+  },
+  "specifications": {
+    "types": {
+      "object": 3494
+    },
+    "count": 3494,
+    "presence": 69.9,
+    "samples": []
+  },
+  "specifications.color": {
+    "types": {
+      "string": 3090
+    },
+    "count": 3090,
+    "presence": 61.8,
+    "samples": [
+      "marron",
+      "noir",
+      "noir"
+    ]
+  },
+  "specifications.warranty_months": {
+    "types": {
+      "integer": 3090
+    },
+    "count": 3090,
+    "presence": 61.8,
+    "samples": [
+      12,
+      0,
+      6
+    ]
+  },
+  "unit_price": {
+    "types": {
+      "float": 239,
+      "integer": 272,
+      "string": 1
+    },
+    "count": 512,
+    "presence": 10.2,
+    "samples": [
+      719.9,
+      5390,
+      1889.9
+    ]
+  },
+  "supplied_by": {
+    "types": {
+      "string": 512
+    },
+    "count": 512,
+    "presence": 10.2,
+    "samples": [
+      "Dar Souk",
+      "Maroc Import",
+      "Marrakech Wholesale"
+    ]
+  },
+  "properties": {
+    "types": {
+      "object": 512
+    },
+    "count": 512,
+    "presence": 10.2,
+    "samples": []
+  },
+  "properties.color": {
+    "types": {
+      "string": 512
+    },
+    "count": 512,
+    "presence": 10.2,
+    "samples": [
+      "rouge",
+      "vert",
+      "beige"
+    ]
+  },
+  "properties.weight_kg": {
+    "types": {
+      "float": 508,
+      "integer": 4
+    },
+    "count": 512,
+    "presence": 10.2,
+    "samples": [
+      7.38,
+      9.01,
+      2.69
+    ]
+  },
+  "weight_kg": {
+    "types": {
+      "float": 986,
+      "integer": 8
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": [
+      9.77,
+      5.88,
+      2.35
+    ]
+  },
+  "dimensions": {
+    "types": {
+      "object": 994
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": []
+  },
+  "dimensions.l": {
+    "types": {
+      "integer": 994
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": [
+      70,
+      28,
+      27
+    ]
+  },
+  "dimensions.w": {
+    "types": {
+      "integer": 994
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": [
+      38,
+      54,
+      31
+    ]
+  },
+  "dimensions.h": {
+    "types": {
+      "integer": 994
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": [
+      17,
+      4,
+      31
+    ]
+  },
+  "tags": {
+    "types": {
+      "array": 994
+    },
+    "count": 994,
+    "presence": 19.9,
+    "samples": []
+  },
+  "specifications.weight_g": {
+    "types": {
+      "integer": 404
+    },
+    "count": 404,
+    "presence": 8.1,
+    "samples": [
+      500,
+      1000,
+      250
+    ]
+  },
+  "specifications.origin": {
+    "types": {
+      "string": 404
+    },
+    "count": 404,
+    "presence": 8.1,
+    "samples": [
+      "Essaouira",
+      "Rif",
+      "Souss"
+    ]
+  }
+}

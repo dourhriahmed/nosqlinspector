@@ -1,0 +1,17 @@
+[
+  {
+    "id": "GATEWAY_KEY_EXPOSED",
+    "severity": "HIGH",
+    "field_regex": "gateway_api_key$",
+    "value_regex": "^(whsec|sk|pk)_",
+    "message": "The field '{field}' stores a payment-gateway key in plaintext.",
+    "message_fr": "Le champ '{field}' stocke une cle de passerelle de paiement en clair."
+  },
+  {
+    "id": "BANK_ACCOUNT_EXPOSED",
+    "severity": "HIGH",
+    "field_regex": "(^|\\.)rib$",
+    "value_regex": "^\\d{24}$",
+    "message": "The field '{field}' stores a bank account number (RIB) in plaintext."
+  }
+]

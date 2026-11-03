@@ -1,0 +1,40 @@
+>>> (executing file "<tmp 2>")
+Generating into 'dataset_morocco' (seed=42, scale=1.0, format=json)
+Customers...
+  customers: 100,000/300,000  (5s)
+  customers: 200,000/300,000  (10s)
+  customers: 300,000/300,000  (16s)
+Products...
+Promos...
+Orders, payments, shipping...
+  orders: 100,000/2,000,000  (9s)
+  orders: 200,000/2,000,000  (18s)
+  orders: 300,000/2,000,000  (28s)
+  orders: 400,000/2,000,000  (38s)
+  orders: 500,000/2,000,000  (49s)
+  orders: 600,000/2,000,000  (60s)
+  orders: 700,000/2,000,000  (69s)
+  orders: 800,000/2,000,000  (79s)
+  orders: 900,000/2,000,000  (89s)
+  orders: 1,000,000/2,000,000  (99s)
+  orders: 1,100,000/2,000,000  (109s)
+  orders: 1,200,000/2,000,000  (118s)
+  orders: 1,300,000/2,000,000  (128s)
+  orders: 1,400,000/2,000,000  (138s)
+  orders: 1,500,000/2,000,000  (149s)
+  orders: 1,600,000/2,000,000  (159s)
+  orders: 1,700,000/2,000,000  (169s)
+  orders: 1,800,000/2,000,000  (179s)
+  orders: 1,900,000/2,000,000  (189s)
+  orders: 2,000,000/2,000,000  (199s)
+
+Done in 218 s
+  customers     300,000 docs     123.4 MB
+  products        8,000 docs       1.9 MB
+  promos         20,000 docs       3.4 MB
+  orders      2,000,000 docs     606.0 MB
+  payments    1,800,000 docs     362.3 MB
+  shipping    1,700,000 docs     544.9 MB
+  injected anomalies: 116,631 (see ground_truth.ndjson)
+
+>>> 

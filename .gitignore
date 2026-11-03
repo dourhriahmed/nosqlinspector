@@ -1,0 +1,27 @@
+# Secrets: never commit credentials
+.env
+*adminsdk*.json
+serviceAccount*.json
+newKey*.json
+*.pem
+.firebaserc
+firebase-tools*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+envs/
+
+# Editors and logs
+.vscode/
+*.log
+
+# Local state and data
+snapshots.json
+custom_rules.json
+*.csv
+dataset_*/
+datasets/

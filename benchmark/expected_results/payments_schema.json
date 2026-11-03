@@ -1,0 +1,195 @@
+{
+  "payment_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "PAY-0000001",
+      "PAY-0000002",
+      "PAY-0000003"
+    ]
+  },
+  "order_id": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "O-0000001",
+      "O-0000002",
+      "O-0000003"
+    ]
+  },
+  "date": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "2026-02-18T06:06:28Z",
+      "2026-01-04T15:57:52Z",
+      "2025-11-01T04:00:09Z"
+    ]
+  },
+  "method": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "card",
+      "mobile_wallet",
+      "bank_transfer"
+    ]
+  },
+  "amount": {
+    "types": {
+      "float": 3326,
+      "integer": 1674
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      3019.9,
+      9269.5,
+      7059.7
+    ]
+  },
+  "currency": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "MAD",
+      "MAD",
+      "MAD"
+    ]
+  },
+  "status": {
+    "types": {
+      "string": 5000
+    },
+    "count": 5000,
+    "presence": 100.0,
+    "samples": [
+      "success",
+      "success",
+      "success"
+    ]
+  },
+  "gateway": {
+    "types": {
+      "string": 2489
+    },
+    "count": 2489,
+    "presence": 49.8,
+    "samples": [
+      "Payzone",
+      "CMI",
+      "CMI"
+    ]
+  },
+  "card_number": {
+    "types": {
+      "string": 2489
+    },
+    "count": 2489,
+    "presence": 49.8,
+    "samples": [
+      "5105105105105100",
+      "6011111111111117",
+      "5105105105105100"
+    ]
+  },
+  "card_expiry": {
+    "types": {
+      "string": 2489
+    },
+    "count": 2489,
+    "presence": 49.8,
+    "samples": [
+      "05/29",
+      "07/27",
+      "08/28"
+    ]
+  },
+  "wallet": {
+    "types": {
+      "string": 600
+    },
+    "count": 600,
+    "presence": 12.0,
+    "samples": [
+      "inwi money",
+      "CIH Pay",
+      "CIH Pay"
+    ]
+  },
+  "rib": {
+    "types": {
+      "string": 535
+    },
+    "count": 535,
+    "presence": 10.7,
+    "samples": [
+      "077410282855349387419517",
+      "089819912508500038742341",
+      "274469526514472438590795"
+    ]
+  },
+  "gateway_api_key": {
+    "types": {
+      "string": 113
+    },
+    "count": 113,
+    "presence": 2.3,
+    "samples": [
+      "whsec_[REDACTED]",
+      "whsec_[REDACTED]",
+      "sk_test_[REDACTED]"
+    ]
+  },
+  "api_key": {
+    "types": {
+      "string": 117
+    },
+    "count": 117,
+    "presence": 2.3,
+    "samples": [
+      "pk_test_[REDACTED]",
+      "sk_test_[REDACTED]",
+      "whsec_[REDACTED]"
+    ]
+  },
+  "secret_key": {
+    "types": {
+      "string": 97
+    },
+    "count": 97,
+    "presence": 1.9,
+    "samples": [
+      "pk_test_[REDACTED]",
+      "sk_test_[REDACTED]",
+      "whsec_[REDACTED]"
+    ]
+  },
+  "cvv": {
+    "types": {
+      "string": 11
+    },
+    "count": 11,
+    "presence": 0.2,
+    "samples": [
+      "130",
+      "523",
+      "510"
+    ]
+  }
+}
